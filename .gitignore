@@ -1,0 +1,26 @@
+# Datasets and generated data splits
+data/raw/
+data/training_set/
+data/validation_set/
+*.jpg
+*.jpeg
+*.png
+!docs/**/*.png
+
+# Trained models and outputs
+models/*.h5
+models/*.keras
+output/
+outputs/*.png
+*.h5
+*.keras
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
